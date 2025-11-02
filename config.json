@@ -1,0 +1,18 @@
+{
+    "services" : [
+        {
+            "name" : "Google",
+            "url" : "https://www.google.com"
+        },
+        {
+            "name" : "GitHub",
+            "url" : "https://www.github.com"
+        },
+        {
+            "name" : "Invalid State",
+            "url" : "https://www.thissitedoesnotexist.error"
+        }
+    ],
+    "check_interval_seconds" : 5,
+    "slow_threshold_ms" : 500
+}
